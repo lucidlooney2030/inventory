@@ -1,2 +1,140 @@
 # inventory
 Inventory of items 
+- Raspberry Pi 5 8GB ×1
+- Raspberry Pi 5 2GB ×1
+- ESP32-3248S035 3.5" CYD ×1
+- Waveshare ESP32-P4-WIFI6-DB ×1
+- Wireless-Tag WT0132P4-A1 ESP32-P4 ×1
+- XIAO ESP32-C6 ×1
+- XIAO ESP32-S3 Plus ×1
+- XIAO ESP32-S3 ×1
+- XIAO ESP32-C5 ×2
+- XIAO ESP32-C3 ×3
+- ESP32-S3 N16R8 CAM board ×2
+- ESP32-S3 N16R8 devkit ×6
+- ESP32-C6 devkit N16 ×1
+- ESP32-C3 dev board ×1
+- Arduino Uno R3 ×1
+- Arduino Nano ×2+
+- MacBook Pro A1278 ×3
+- Lenovo IdeaPad 3 ×1
+- Lenovo ThinkPad E16 Gen 2 ×1
+- Samsung Galaxy Tab A9+ ×1
+- Moto G Stylus 5G 2023 ×1
+- Crucial Ballistix Sport DDR3L 4GB SODIMM ×1
+- Samsung PM991 128GB NVMe ×1
+- Micron 2450 512GB NVMe ×1
+- Samsung T7 SSD ×1
+- microSD cards
+- Pi 5 PCIe M.2 adapter ×1
+- SX1262 915MHz LoRa module ×2
+- Ebyte E22-900M22S SX1262 ×2
+- 915MHz spring antennas ×2
+- 915MHz U.FL whip antennas ×4
+- ESP8266 ESP-12F IR board ×1
+- ESP_IR_TR_WIFI module ×1
+- Rd-03D 24GHz radar ×1
+- HLK-LD2420 24GHz radar ×4
+- HLK-LD6004 60GHz radar ×1
+- AM312 PIR sensors ×10
+- XY-377 sound sensor ×1
+- MAX30102 ×1
+- DHT11 ×2
+- Hall sensor kit, 80pcs
+- Accelerometer ×1
+- ADXL345 ×1
+- INA226 ×1
+- Ultrasonic transducers
+- Piezo discs
+- GY-271 QMC5883L magnetometer ×3
+- AK09911C magnetometer ×1
+- MCP23017 I2C expander ×3
+- Hisense TV speaker modules ×2
+- Samsung TV speaker bar BN96-55415A ×1
+- MAX98357A I2S amp ×2
+- PAM8403 stereo amp ×2+
+- Mini speaker driver 40mm 8Ω ×1
+- Bone-conduction driver ×1
+- Omnidirectional microphone ×1
+- ReSpeaker 2-Mics Pi HAT V2.0 ×1
+- SPH0645 I2S microphone ×2
+- INMP441 I2S microphone ×1
+- Raspberry Pi Camera Module 3 ×1
+- Grove Vision AI V2 ×1
+- OV9281 camera ×1
+- OV5647 MF75 camera ×1
+- Seeed OV5647-62 camera ×1
+- Unmarked camera, HBV Raspberry 150 FPC cable ×1
+- MHS 3.5" SPI display ×1
+- 2.8" SPI TFT touch display ×4
+- 2.4" TFT + EC11 encoder board ×2
+- 2.4" TFT SPI 240×320 ×1
+- 2.25" TFT bar 76×284 ST7789 ×2
+- M35 2.25" TFT ILI9341 ×2
+- 2.0" IPS TFT ST7789V ×1
+- 1.69" IPS TFT ST7789 ×1
+- 1.28" round GC9A01 TFT ×5
+- 1.14" IPS TFT ST7789 ×1
+- 0.91" I2C OLED SSD1306 ×1
+- OLED + rotary-encoder HMI panel ×2
+- Tiny display monitors
+- WS2812B 16-LED rings ×3
+- PCA9685 PWM driver ×1
+- Sanyo Ultra Tiny 4.7mm steppers ×10
+- 8mm micro steppers ×2
+- Three-phase DIY brushless generator motors ×2
+- A4988 stepper driver ×1
+- DRV8833 motor driver ×1
+- HW-134A stepper driver ×1
+- UBTECH Ukit serial-bus servos ×8
+- SG90 360° servos ×4
+- MG995 servo ×1
+- USB-C PD decoy breakouts ×2+
+- 3.7V battery packs
+- Battery packs
+- Laptop batteries
+- Qi wireless transmitter ×1
+- 103450 LiPo cells
+- TP4056 USB-C charger/boost boards ×10
+- CN3791 MPPT solar charger ×1
+- MT3608 boost converters ×5
+- XY-MOS MOSFET modules ×4+
+- USB-C 18650 charge/boost boards ×6
+- LX-LCBST charge/discharge boost modules ×5
+- Six-port micro-USB charging boards ×10
+- 18650 USB-C boost module ×1
+- Dell H950EF-00 950W PSU ×1
+- Delta AUC1212DE 120mm fan ×1
+- NVIDIA Quadro P4000 8GB ×1
+- SK hynix 16GB DDR4-2666 RDIMM ECC ×4
+- SP1848-27145 TEG modules ×6
+- IBT-2 BTS7960 H-bridge ×1
+- Solar panels 130×60 ×2
+- Solar panels 84.5×55.5 ×2
+- Solar panels 133×76 ×3
+- Solar panel 145×145 ×1
+- Anycubic Kobra 3 Max ×1
+- Soldering iron ×1
+- AstroAI M6KOR multimeter ×1
+- Calipers ×1
+- AD9833 DDS signal generator ×1
+- MB102 breadboard power supplies ×3
+- Resistors, transistors
+- Jumper wires, breadboards
+- Dupont wires M-F 40pcs
+- Dupont wires F-F 40pcs
+- Dupont connector kit 310pcs
+- Pin header strips
+- 26 AWG wire pack
+- 1N5408 diodes ×10
+- 1N5819 Schottky diodes
+- Toroidal inductors
+- HW-131 USB hub modules ×3
+- Optocoupler modules ×3
+- BE-220 GPS
+- Wio-SX1262 modules
+- Meshtastic XIAO nRF52840 + Wio-SX1262 kits ×2
+- XIAO Logger HAT ×1
+- CardKB2 keyboard ×1
+- Beam splitter cube 25.4mm ×1
+- GQ-16F-A push buttons ×2
